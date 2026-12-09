@@ -1,0 +1,6 @@
+72h, $0 upfront, one solo dev + an AI coding assistant:
+H0-4 Upwork: bid only on bug-fix posts under 24h old. Script: "Send the broken file. I return it fixed with a passing regression test in 24h; you pay only if it runs. $75 flat." First line of every bid quotes the buyer's own error message.
+H4-24 Deliver 3 fixes = $225: the assistant reproduces, patches, adds a regression test; send a green-test screenshot with each delivery.
+H24-40 Upsell all three: "Want a one-page site for this? $125, live in 12h." Expect 2 yeses = $250.
+H40-60 Day 2, same script on fresh posts: 2 more fixes = $150.
+H60-72 Invoice on completion; Upwork releases funds within 24h of approval. Totals: 5 fixes x $75 + 2 sites x $125 = $625; the $500 line is crossed at H64 with 4 fixes and 2 sites.
